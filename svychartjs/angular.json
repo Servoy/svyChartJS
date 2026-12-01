@@ -9,21 +9,32 @@
     "@servoy/svychartjs": {
       "projectType": "library",
       "root": "projects/svychartjs",
-      "sourceRoot": "projects/svychartjs/src",
+      "sourceRoot": "projects/svychartjs",
       "prefix": "lib",
       "architect": {
         "build": {
-          "builder": "@angular/build:ng-packagr",
+          "builder": "@angular/build:library",
           "options": {
             "tsConfig": "projects/svychartjs/tsconfig.lib.json",
-            "project": "projects/svychartjs/ng-package.json"
+            "outputPath": "dist/servoy/svychartjs",
+            "allowedNonPeerDependencies": [
+              "chart.js",
+              "ng2-charts",
+              "chartjs-adapter-luxon",
+              "@energiency/chartjs-plugin-piechart-outlabels",
+              "chartjs-plugin-annotation",
+              "chartjs-plugin-datalabels",
+              "chartjs-chart-funnel",
+              "chartjs-chart-treemap",
+              "chart.js-plugin-labels-dv"
+            ]
           },
           "configurations": {
             "production": {
               "tsConfig": "projects/svychartjs/tsconfig.lib.prod.json"
             },
             "development": {
-              "tsConfig": "projects/svychartjs/tsconfig.lib.json"
+              "compilationMode": "full"
             }
           },
           "defaultConfiguration": "production"

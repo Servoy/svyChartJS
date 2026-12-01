@@ -1,17 +1,19 @@
 {
   "name": "@servoy/svychartjs",
+  "exports": {
+    ".": "./src/public-api.ts"
+  },
   "version": "2026.9.1",
   "dependencies": {
-    "chart.js": "^4.4",
-    "ng2-charts": "^8",
+    "chart.js": "^4.6",
+    "ng2-charts": "^11",
     "chartjs-adapter-luxon": "<2",
     "@energiency/chartjs-plugin-piechart-outlabels": "<1.4",
     "chartjs-plugin-annotation": "^3.1.0",
     "chartjs-plugin-datalabels": "<3",
     "chartjs-chart-funnel": "<4.5",
     "chart.js-plugin-labels-dv": "5.0.1-beta",
-    "chartjs-chart-treemap": "^3.1",
-    "tslib": "*"
+    "chartjs-chart-treemap": "^5.0"
   },
   "license": "MIT",
   "repository": {
