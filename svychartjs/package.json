@@ -1,6 +1,6 @@
 {
   "name": "svychartjs",
-  "version": "2024.3.5",
+  "version": "2024.3.6-pre",
   "scripts": {
     "ng": "ng",
     "start": "ng serve",
